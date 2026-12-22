@@ -11,7 +11,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/news")
-public class NewsController<NewsService> {
+public class NewsController {
 
     @Autowired
     NewsService newsService;
