@@ -1,13 +1,13 @@
-package com.example.playgalaxynew;
+package com.playgalaxy.api_gateway;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class PlayGalaxyNewApplicationTests {
+class ApiGatewayApplicationTests {
 
-    @Test
-    void contextLoads() {
-    }
+	@Test
+	void contextLoads() {
+	}
 
 }

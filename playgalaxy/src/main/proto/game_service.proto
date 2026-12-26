@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.example.playgalaxynew.gameservice.grpc";
+option java_outer_classname = "GameServiceProto";
+
+service GameService {
+    rpc CheckGameExists (GameRequest) returns (GameResponse);
+}
+
+message GameRequest {
+    string game_id = 1;
+}
+
+message GameResponse {
+    bool exists = 1;
+    double price = 2;
+    string file_key = 3;
+}
